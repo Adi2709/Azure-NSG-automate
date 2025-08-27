@@ -1,31 +1,14 @@
-Hello my name is Aditya Rastogi.
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
+Hello my name is Aditya Rastogi. This is a note of all the Git commands practiced:
 
-Aditya
-
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-Aditya
-
+Git status
+Git add
+git commit -m "add a comment"
+git restored --staged filename.txt
+git log
+rm -rf filename   #to delete a file
+git stash	#to keep the changes in the background and not commit
+git stash pop
+git stash clear
 
 
 
